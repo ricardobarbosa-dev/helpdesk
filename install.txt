@@ -17,3 +17,6 @@ db.sqlite3
 # comitando os arquivos para o github
 git add .
 git commit -m "chore: inicia o projeto Django"
+
+# criando o app 'tickets'
+    python manage.py startapp tickets

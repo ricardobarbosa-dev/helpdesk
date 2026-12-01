@@ -1,0 +1,6 @@
+Por que o .gitignore ignora a pasta .venv/ ?
+    Sobre o .venv/: você acertou que ele guarda as bibliotecas. O motivo principal de não ir pro Git é que ele é pesado e específico da sua máquina, e qualquer pessoa consegue recriá-lo a partir de uma lista de dependências. Essa lista é o requirements.txt
+    pip freeze > requirements.txt
+
+O startproject config . criou uma pasta config/. Abra config/settings.py e me diga o que você acha que é a lista INSTALLED_APPS.
+    Sobre INSTALLED_APPS: você está perto, mas não são “pastas”. É a lista de apps que o Django deve ativar, e um app é um módulo com uma função específica (usuários, chamados, etc.). Nela entram três tipos: apps do próprio Django (admin, auth), de terceiros (rest_framework) e os nossos. Se um app não está na lista, o Django o ignora: não cria as tabelas dele nem carrega o admin dele.
